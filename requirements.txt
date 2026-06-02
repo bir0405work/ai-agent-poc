@@ -1,0 +1,20 @@
+# AI & MCP Frameworks
+pydantic-ai # vs https://github.com/google/adk-python , which is google's agent sdk
+mcp
+fastmcp
+
+# Google Cloud & LLM Integration
+google-genai
+google-cloud-firestore
+google-cloud-secret-manager
+
+# Web Server & API (For Cloud Run deployment)
+fastapi
+uvicorn[standard]
+
+# Configuration
+pydantic-settings
+
+# Testing
+pytest
+pytest-asyncio
